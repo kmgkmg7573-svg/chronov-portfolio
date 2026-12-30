@@ -34,8 +34,8 @@
       ],
       tags: ['뷰티 디바이스', '4모드 LED', '피부 단면', '16:9', '17.5초', '블렌더 Cycles'],
       imgs: [
-        ['assets/img/pf36_cover.jpg', '금속 브러시드 헤드와 4색 LED 핀이 빛나는 빛결 BITGYEOL D4 거치대 히어로 컷'],
-        ['assets/img/pf36_b.jpg', '빛결 BITGYEOL D4 헤드의 4핀 LED에서 골드 빛줄기가 피부 세포층을 비추는 3D 컷'],
+        ['assets/img/pf36_cover.jpg', '빛결 BITGYEOL D4 헤드의 4핀 LED에서 골드 빛줄기가 피부 세포층으로 들어가는 3D 컷'],
+        ['assets/img/pf36_b.jpg', '금속 브러시드 헤드와 4색 LED 핀이 빛나는 빛결 BITGYEOL D4 거치대 히어로 컷'],
         ['assets/img/pf36_c.jpg', '골드·로즈·쿨블루·화이트 4가지 모드를 4분할로 비교한 빛결 BITGYEOL D4 3D 컷']
       ]
     },
