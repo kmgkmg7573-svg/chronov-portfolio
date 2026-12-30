@@ -12,6 +12,165 @@
 <meta property="og:image" content="https://kmgkmg7573-svg.github.io/chronov-portfolio/assets/img/og_chronov.jpg">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/css/style.css">
+<!-- CHRONOV-ANALYTICS:START -->
+<!-- GA4 · Chronov Portfolio (G-ZJ8FPMP1HZ) — 무료 플랜 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJ8FPMP1HZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZJ8FPMP1HZ');
+</script>
+<!-- Microsoft Clarity · Chronov Portfolio -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "1015bkl4gn5");
+</script>
+<!-- Chronov conversion events: portfolio_open · cta_quote_click · outbound_channel_click · guide_open · form_submit -->
+<script>
+(function () {
+  'use strict';
+  function track(name, params) {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', name, params || {});
+  }
+  function clean(s) { return String(s == null ? '' : s).replace(/\s+/g, ' ').trim(); }
+  function normPath(p) { return String(p || '/').replace(/index\.html$/, ''); }
+  function guideSlug(path) {
+    var m = String(path || '').match(/\/guide\/([^\/]+)\/?$/);
+    return m ? m[1] : (String(path || '').indexOf('/guide/') !== -1 ? 'hub' : '');
+  }
+  function channelOf(u) {
+    if (!u) return '';
+    if (u.protocol === 'mailto:') return 'email';
+    var h = (u.hostname || '').toLowerCase();
+    if (h === 'kmgkmg7573-svg.github.io') return '';
+    if (h.indexOf('kmong.com') !== -1) return 'kmong';
+    if (h.indexOf('behance.net') !== -1) return 'behance';
+    if (h.indexOf('instagram.com') !== -1) return 'instagram';
+    if (h.indexOf('threads.net') !== -1 || h.indexOf('threads.com') !== -1) return 'threads';
+    if (h.indexOf('litt.ly') !== -1) return 'littly';
+    if (h.indexOf('youtube.com') !== -1 || h.indexOf('youtu.be') !== -1) return 'youtube';
+    if (h.indexOf('tistory.com') !== -1 || h.indexOf('blogspot.com') !== -1) return 'blog';
+    return h ? 'external' : '';
+  }
+  function ctaSource(el) {
+    if (el.id === 'modalCta') return 'modal';
+    if (el.closest('#gMobileCta')) return 'guide_mobile';
+    if (el.classList.contains('header-cta')) return 'header';
+    if (el.classList.contains('mobile-cta')) return 'mobile_menu';
+    if (el.classList.contains('g-nav-cta')) return 'guide_nav';
+    if (el.classList.contains('service-link')) return 'service';
+    if (el.closest('.contact, #contact')) return 'contact_section';
+    if (el.closest('#cta, .cta-actions')) return 'cta_section';
+    if (el.closest('footer, .site-footer, .g-footer')) return 'footer';
+    if (el.closest('.hero, .hub-hero')) return 'hero';
+    return 'link';
+  }
+  function emitPortfolioOpen(card, method) {
+    var titleEl = card.querySelector('.work-title');
+    var codeEl = card.querySelector('.work-code');
+    track('portfolio_open', {
+      work_id: card.getAttribute('data-work') || '',
+      work_code: clean(codeEl ? codeEl.textContent : ''),
+      work_title: clean(titleEl ? titleEl.textContent : (card.getAttribute('aria-label') || '')).slice(0, 120),
+      method: method
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var el = t.closest('a[href], button, [role="button"]');
+    var card = t.closest('.work-card');
+
+    /* 1) portfolio_open — 작품 카드 클릭 → 상세 모달 */
+    if (card) emitPortfolioOpen(card, 'click');
+    if (!el) return;
+
+    var href = el.getAttribute('href') || '';
+    var text = clean(el.textContent);
+    var label = clean(el.getAttribute('aria-label') || text).slice(0, 120);
+    var abs = null;
+    if (href) { try { abs = new URL(href, location.href); } catch (err) { abs = null; } }
+    var sameSite = !!abs && abs.origin === location.origin;
+    var isQuoteAnchor = sameSite && (abs.hash === '#contact' || abs.hash === '#cta');
+    var quoteText = /(견적|상담|문의)/.test(text) || /(견적|상담|문의)/.test(label);
+
+    /* 2) cta_quote_click — 무료 견적·방향 상담 버튼/링크 */
+    var isCta = el.id === 'modalCta' ||
+      el.matches('.header-cta, .mobile-cta, .g-nav-cta, .service-link') ||
+      !!el.closest('#gMobileCta') ||
+      (isQuoteAnchor && quoteText) ||
+      (el.matches('a.btn') && (quoteText || /^mailto:/i.test(href) || /kmong\.com/i.test(href)));
+    if (isCta) {
+      var ctaParams = {
+        cta_source: ctaSource(el),
+        cta_label: label,
+        link_url: abs ? abs.href : href
+      };
+      if (el.id === 'modalCta') {
+        var codeEl = document.getElementById('modalCode');
+        ctaParams.work_id = clean(codeEl ? codeEl.textContent : '').toLowerCase();
+      }
+      track('cta_quote_click', ctaParams);
+    }
+
+    /* 3) outbound_channel_click — 크몽 · 이메일 · SNS · Littly 등 외부 채널 */
+    var channel = sameSite ? '' : channelOf(abs);
+    if (!channel && el.getAttribute('data-sns')) channel = el.getAttribute('data-sns');
+    if (channel) {
+      track('outbound_channel_click', {
+        channel: channel,
+        link_url: sameSite ? '' : (abs ? abs.href : href),
+        link_text: label,
+        link_status: el.getAttribute('data-status') || 'live'
+      });
+    }
+
+    /* 4) guide_open — /guide/ 문서(허브·편) 간 이동 */
+    if (sameSite) {
+      var toPath = normPath(abs.pathname);
+      var fromPath = normPath(location.pathname);
+      if (toPath.indexOf('/guide/') !== -1 && toPath !== fromPath) {
+        var cardNode = el.closest('.guide-card, .rel-card');
+        var titleNode = cardNode ? cardNode.querySelector('.gc-title, h3') : null;
+        var src = el.closest('.g-related') ? 'related_card' :
+          (el.closest('.guide-grid, .guide-card') ? 'hub_card' : 'link');
+        track('guide_open', {
+          guide_slug: guideSlug(toPath),
+          guide_path: toPath,
+          source: src,
+          link_text: clean(titleNode ? titleNode.textContent : label).slice(0, 120)
+        });
+      }
+    }
+  });
+
+  /* 키보드(Enter/Space)로 작품 카드 열기 — main.js openWork 와 동일 조건 */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var card = t.closest('.work-card');
+    if (card) emitPortfolioOpen(card, 'keyboard');
+  });
+
+  /* 5) form_submit — 견적/상담 폼이 추가되면 자동으로 잡히도록 대리 리스너 등록 */
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || f.tagName !== 'FORM') return;
+    track('form_submit', {
+      form_id: f.id || f.getAttribute('name') || 'form',
+      form_action: f.getAttribute('action') || ''
+    });
+  }, true);
+})();
+</script>
+<!-- CHRONOV-ANALYTICS:END -->
 </head>
 <body>
 
