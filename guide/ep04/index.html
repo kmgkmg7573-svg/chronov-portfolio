@@ -366,14 +366,14 @@ pre code{background:none;border:0;padding:0;color:inherit;font-size:inherit;word
   </aside>
   <main id="main" class="article">
 <h2 id="howto">이 문서 사용법</h2>
-<ul><li>세 군데는 <strong>결과물을 받은 직후</strong>, <strong>견적 전 포트폴리오를 볼 때</strong>, <strong>시안을 확인할 때</strong> 같은 세 줄로 쓰시면 됩니다.</li><li>표의 설정값(roughness, IOR, 스톱 등)은 Blender 4.2 Cycles 기준으로 크로노프가 쓰는 <strong>작업 기준값</strong>입니다. 제품·장면·광원 세기에 따라 달라집니다.</li><li>예시 브랜드·제품은 모두 <strong>가상 예시</strong>입니다. 실제 성능 수치나 특정 결과를 약속하지 않습니다.</li></ul>
+<ul><li>세 군데는 <strong>결과물을 받은 직후</strong>, <strong>견적 전 포트폴리오를 볼 때</strong>, <strong>시안을 확인할 때</strong> 같은 세 줄로 쓰시면 됩니다.</li><li>표의 설정값(roughness, IOR, 스톱 등)은 Blender 4.2 Cycles 기준으로 크로노프가 쓰는 <strong>작업 기준값</strong>입니다. 제품·장면·광원 세기에 따라 달라집니다.</li><li>실제 성능 수치나 특정 결과를 약속하지 않습니다.</li></ul>
 <h2 id="check3">1. 외주 체크 3기준 — 결과물에서 먼저 볼 곳</h2>
 <h3 id="1-1-감독이-완성-컷에서-먼저-보는-3군데">1-1. 감독이 완성 컷에서 먼저 보는 3군데</h3>
 <div class="table-wrap"><table class="wide"><thead><tr><th>표시</th><th>체크 기준</th><th>화면에서 보이는 것</th><th>없으면 생기는 일</th><th>발주자가 물어볼 한 줄</th></tr></thead><tbody><tr><td>①</td><td><strong>엣지 림라이트</strong></td><td>배경과 제품 윤곽을 따라 얇게 그어지는 하이라이트 선</td><td>제품이 배경에 묻혀 ‘그냥 사진’처럼 보임</td><td>“제품 뒤에서 좁은 림 라이트로 엣지에 얇은 선을 넣어 주셨나요?”</td></tr><tr><td>②</td><td><strong>금속 반사 · 굴절</strong></td><td>금속에는 주변 반사가 줄무늬처럼 정리되고, 유리·액체는 두께로 빛이 꺾여 속 색이 진해짐</td><td>표면이 다 똑같이 번들거려 플라스틱·‘붙인 이미지’처럼 보임</td><td>“금속 반사 환경과 유리 두께(굴절)를 실제 값으로 잡아 주셨나요?”</td></tr><tr><td>③</td><td><strong>접촉 그림자</strong></td><td>제품 밑면과 바닥이 맞닿는 좁고 진한 어두운 경계</td><td>제품이 공중에 뜬 것처럼 보이고 ‘CG 티’가 남음</td><td>“밑면이 바닥에 닿는 접촉 그림자를 짧고 진하게 잡아 주셨나요?”</td></tr></tbody></table></div>
 <blockquote><p>세 가지 중 하나만 빠져도 컷이 ‘만들어 둔 이미지’처럼 보입니다. 화려한 소품을 더하는 것보다 이 세 곳을 먼저 채우게 요청하세요.</p></blockquote>
 <h3 id="1-2-결과물-1분-점검-체크리스트-6">1-2. 결과물 1분 점검 체크리스트 6</h3>
 <ul class="tasks"><li class="task">① 제품 윤곽을 따라 배경과 구분되는 얇은 하이라이트 선이 보이는가 (넓게 퍼지지 않았는가)</li><li class="task">② 금속·크롬에 주변 반사가 줄무늬처럼 정리되어 보이는가 (검게 죽거나 하얗게 날지 않았는가)</li><li class="task">② 유리·액체가 두께를 가진 듯 빛이 꺾이고, 속 색이 두께에 따라 진해지는가</li><li class="task">③ 제품 밑면과 바닥이 맞닿는 좁고 진한 그림자 경계가 보이는가</li><li class="task">배경이 제품보다 한 단계 어둡고, 시선이 제품에 머무는가</li><li class="task">소품·글자가 시선을 뺏지 않고, 한 화면에 핵심이 1개로 정리됐는가</li></ul>
-<h3 id="1-3-예시로-보기-크림-크롬-에스프레소-머신-가상-제품-예시">1-3. 예시로 보기 — 크림·크롬 에스프레소 머신 (가상 제품 예시)</h3>
+<h3 id="1-3-예시로-보기-크림-크롬-에스프레소-머신">1-3. 예시로 보기 — 크림·크롬 에스프레소 머신</h3>
 <div class="table-wrap"><table class=""><thead><tr><th>기준</th><th>이 컷에서 보는 법</th><th>합격 신호</th></tr></thead><tbody><tr><td>① 엣지 림라이트</td><td>머신 상판·측면 실루엣을 따라 얇은 금색 선</td><td>선이 넓게 퍼지지 않고 1px~2px 두께로 정리됨</td></tr><tr><td>② 금속 반사·굴절</td><td>크롬 그룹헤드와 스팀 완드의 반사, 추출된 커피의 투명감</td><td>반사가 세로 줄무늬로 정렬되고, 커피 속이 빛을 머금음</td></tr><tr><td>③ 접촉 그림자</td><td>머신 받침과 검은 대리석 상판이 닿는 경계</td><td>밑면에 가는 진한 선 + 대리석에 아주 옅은 반사</td></tr></tbody></table></div>
 <h2 id="request">2. 발주 요청문 — 그대로 복사해서 보내세요</h2>
 <h3 id="2-1-3기준-요청문-복붙용">2-1. 3기준 요청문 (복붙용)</h3>
@@ -410,8 +410,8 @@ pre code{background:none;border:0;padding:0;color:inherit;font-size:inherit;word
 <h3 id="q6-제품-사진만-있는데-방향을-잡아-주실-수-있나요">Q6. 제품 사진만 있는데 방향을 잡아 주실 수 있나요?</h3>
 <p>네. 제품 사진 3~4장(정면·45°·측면·디테일)과 쓰실 곳을 아래 <strong>무료 방향 상담 · 견적 알아보기</strong> 링크로 보내 주시면, 어떤 조명·재질로 ①②③을 살릴지 방향과 맞춤 견적을 정리해 드립니다.</p>
 <hr>
-<p><strong>근거와 한계</strong> — 이 문서는 크로노프 제작 노트(2026-12~2027-01)를 바탕으로 정리했습니다. 설정값은 Blender 4.2 Cycles 기준의 작업 경험이며 제품·장면에 따라 달라질 수 있습니다. 예시 브랜드·제품은 모두 가상 예시입니다. 특정 성능 수치나 결과를 보장하지 않습니다.</p>
-<p><code>가상 브랜드 예시 · Blender 4.2 Cycles · 크로노프 CHRONOV</code></p>
+<p><strong>근거와 한계</strong> — 이 문서는 크로노프 제작 노트(2026-12~2027-01)를 바탕으로 정리했습니다. 설정값은 Blender 4.2 Cycles 기준의 작업 경험이며 제품·장면에 따라 달라질 수 있습니다. 특정 성능 수치나 결과를 보장하지 않습니다.</p>
+<p><code>Blender 4.2 Cycles · 크로노프 CHRONOV</code></p>
   </main>
 </div>
 
@@ -422,7 +422,7 @@ pre code{background:none;border:0;padding:0;color:inherit;font-size:inherit;word
       <div class="fa-eyebrow">CHRONOV · 3D PRODUCT MOTION</div>
       <p class="fa-copy">제품 사진 3~4장만 있으셔도<br>어울리는 연출 방향부터 함께 정리해 드립니다.</p>
       <a class="fa-link" href="https://litt.ly/chronov" target="_blank" rel="noopener">무료 방향 상담 · 견적 알아보기 <span>↗</span></a>
-      <p class="fa-fine">가상 브랜드 예시 · Blender 4.2 Cycles · © 2027 CHRONOV</p>
+      <p class="fa-fine">Blender 4.2 Cycles · © 2027 CHRONOV</p>
     </div>
   </div>
 </footer>

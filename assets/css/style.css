@@ -458,16 +458,6 @@ body.menu-open .mobile-panel{transform:none;opacity:1;visibility:visible;pointer
 }
 .email-label{font-family:'Plus Jakarta Sans',sans-serif;font-size:9.5px;font-weight:800;letter-spacing:.22em;color:var(--gold)}
 .email-box strong{font-family:'Plus Jakarta Sans','Pretendard',sans-serif;font-size:17px;font-weight:700;letter-spacing:.01em;color:var(--ivory)}
-/* SNS 3채널 (@chronov.studio) — 계정 개설 전이라 '준비 중' 배지 + #contact 안내 연결 */
-.sns-block{margin-top:20px;padding-top:16px;border-top:1px solid var(--line-2);max-width:560px}
-.sns-label{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-family:'Plus Jakarta Sans','Pretendard',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.16em;color:var(--muted-2);text-transform:uppercase}
-.sns-label b{color:var(--gold-pale);letter-spacing:.05em;font-weight:700}
-.sns-soon-tag{font-family:'Pretendard',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0;color:var(--muted);border:1px dashed rgba(245,243,238,.26);border-radius:999px;padding:2px 8px;text-transform:none}
-.sns-row{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
-.sns-link{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:rgba(245,243,238,.86);text-decoration:none;font-size:12.5px;font-weight:600;letter-spacing:-.01em;transition:.25s}
-.sns-link:hover{border-color:rgba(227,184,79,.55);color:var(--ivory);background:rgba(227,184,79,.08)}
-.sns-svg{width:16px;height:16px;flex:0 0 auto;color:var(--gold-pale);fill:currentColor}
-.sns-badge{font-size:9.5px;font-weight:700;letter-spacing:0;color:var(--muted-2);border:1px solid var(--line);border-radius:999px;padding:1px 6px;background:rgba(255,255,255,.03)}
 .copy-btn{
   flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:74px;height:auto;padding:0 18px;border-radius:14px;
   border:1px solid rgba(227,184,79,.45);background:rgba(227,184,79,.09);color:var(--gold-pale);
@@ -478,7 +468,6 @@ body.menu-open .mobile-panel{transform:none;opacity:1;visibility:visible;pointer
 .copy-btn.small{min-width:0;padding:6px 12px;font-size:11.5px;border-radius:999px}
 .contact-actions{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
 .contact-small{margin-top:18px;font-size:12.5px;color:var(--muted-2)}
-.contact-small a{color:var(--gold-pale);text-decoration:none;border-bottom:1px solid rgba(227,184,79,.35)}
 
 .template-card{
   position:relative;z-index:2;padding:24px 24px 20px;border-radius:20px;
@@ -507,12 +496,6 @@ body.menu-open .mobile-panel{transform:none;opacity:1;visibility:visible;pointer
 .footer-nav{display:flex;gap:26px}
 .footer-nav a{font-family:'Plus Jakarta Sans','Pretendard',sans-serif;font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--muted);text-decoration:none;transition:color .25s}
 .footer-nav a:hover{color:var(--gold-pale)}
-.footer-sns{display:flex;align-items:center;gap:8px}
-.sns-ico-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);text-decoration:none;transition:.25s}
-.sns-ico-btn .sns-svg{width:15px;height:15px;color:var(--muted)}
-.sns-ico-btn:hover{border-color:rgba(227,184,79,.6);background:rgba(227,184,79,.1)}
-.sns-ico-btn:hover .sns-svg{color:var(--gold-pale)}
-.footer-sns-note{font-family:'Plus Jakarta Sans','Pretendard',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.04em;color:var(--muted-2);margin-left:4px}
 .footer-meta{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 30px;padding-top:22px;border-top:1px solid var(--line-2);font-size:11.5px;color:var(--muted-2);letter-spacing:.01em}
 
 /* ==========================================================================
@@ -687,7 +670,6 @@ body.menu-open .mobile-panel{transform:none;opacity:1;visibility:visible;pointer
   .footer-links{justify-content:flex-start;gap:14px 18px}
   .footer-nav{gap:20px;flex-wrap:wrap}
   .footer-meta{flex-direction:column}
-  .sns-link{height:38px;padding:0 12px;font-size:12px}
   .to-top{right:16px;bottom:16px;width:42px;height:42px}
 }
 @media (max-width:420px){
@@ -796,7 +778,6 @@ body.menu-open .mobile-panel{transform:none;opacity:1;visibility:visible;pointer
 }
 .ab-head{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;padding-bottom:18px;border-bottom:1px solid var(--line-2)}
 .ab-label{font-family:'Plus Jakarta Sans','Pretendard',sans-serif;font-size:13.5px;font-weight:800;letter-spacing:.1em;color:var(--gold)}
-.ab-badge{font-size:12.5px;font-weight:700;letter-spacing:.01em;color:var(--gold-pale);border:1px solid rgba(227,184,79,.4);background:rgba(227,184,79,.08);border-radius:999px;padding:4px 12px}
 .ab-grid{display:grid;grid-template-columns:repeat(3,1fr)}
 .ab-stat{padding:28px 30px 10px;transition:opacity .8s var(--ease) var(--d,0ms),transform .8s var(--ease) var(--d,0ms)}
 .ab-stat:not(.in){opacity:0;transform:translateY(20px)}

@@ -10,8 +10,8 @@
       code: 'PF37',
       cat: '음료·F&B · 제품 광고',
       title: '유자버블 YUJA BUBBLE — 탄산 음료 3D 제품 광고',
-      product: 'YUJA BUBBLE (가상 브랜드) · SPARKLING CITRUS DRINK',
-      desc: '가상 음료 브랜드 유자버블(YUJA BUBBLE)을 위해 제작한 16초 가로형 3D 제품 광고입니다. 캔 스플래시(유체 시뮬레이션) → 결로 물방울 굴절 매크로 → 탄산 속 과육 클로즈업 → 따르기 → 엔딩 키비주얼까지, 청량한 음료의 질감과 탄산감을 6컷 호흡으로 구성했습니다.',
+      product: 'YUJA BUBBLE · SPARKLING CITRUS DRINK',
+      desc: '음료 브랜드 유자버블(YUJA BUBBLE)을 위해 제작한 16초 가로형 3D 제품 광고입니다. 캔 스플래시(유체 시뮬레이션) → 결로 물방울 굴절 매크로 → 탄산 속 과육 클로즈업 → 따르기 → 엔딩 키비주얼까지, 청량한 음료의 질감과 탄산감을 6컷 호흡으로 구성했습니다.',
       video: 'assets/video/pf37.mp4',
       poster: 'assets/img/pf37_cover.jpg',
       meta: {
@@ -22,7 +22,7 @@
         deliverables: 'MP4 · 대표 스틸컷 4종'
       },
       story: {
-        challenge: '가상 탄산 음료 브랜드 유자버블의 이름과 맛을 16초 안에 한눈에 보여 주는 것. 캔 이름이 크게 읽히면서도 청량한 음료의 질감과 탄산감이 살아 있어야 했습니다.',
+        challenge: '탄산 음료 브랜드 유자버블의 이름과 맛을 16초 안에 한눈에 보여 주는 것. 캔 이름이 크게 읽히면서도 청량한 음료의 질감과 탄산감이 살아 있어야 했습니다.',
         approach: '캔이 물에 떨어지며 물보라와 유자·얼음이 튀어 오르는 스플래시로 시작해, 캔 표면의 결로 물방울이 빛을 굴절시키는 매크로, 탄산 기포 속 유자 과육 클로즈업, 잔에 따르는 물줄기, 기포가 올라오는 화면, 그리고 “톡, 유자 한 모금” 엔딩 키비주얼까지 6컷으로 이어지게 구성했습니다.',
         result: '블렌더 4.2 Cycles로 최종 540프레임을 약 10시간에 렌더해 16초 16:9 1920×1080 30fps MP4와 대표 스틸컷 4종을 납품 스펙으로 정리했습니다. 캔 이름과 문구가 또렷하게 읽히도록 엔딩 정물 구도를 잡았습니다.'
       },
@@ -30,7 +30,7 @@
         ['제작 방식', '블렌더 4.2 Cycles · 유체 시뮬레이션 · 결로 물방울 5천여 개 · 30fps'],
         ['기간', 'Cycles 렌더 약 10시간 (540프레임 · 프레임당 평균 약 66초)'],
         ['납품 스펙', '16초 · 16:9 1920×1080 · 30fps MP4 · 대표 스틸컷 4종'],
-        ['표기', '가상 브랜드 포트폴리오 예시 · 크로노프 (Chronov)']
+        ['표기', '크로노프 (Chronov) 포트폴리오']
       ],
       tags: ['음료', 'F&B', '탄산 음료', '제품 광고', '16:9', '16초', '블렌더 Cycles'],
       imgs: [
@@ -45,7 +45,7 @@
       code: 'PF36',
       cat: '4모드 LED · 뷰티 디바이스',
       title: '빛결 BITGYEOL D4 — 4모드 LED 뷰티 디바이스',
-      product: 'BITGYEOL D4 (가상 브랜드) · 4-MODE LED BEAUTY DEVICE',
+      product: 'BITGYEOL D4 · 4-MODE LED BEAUTY DEVICE',
       desc: '금속 브러시드 헤드의 기기가 피부에 닿는 순간부터 시작해, 4핀 LED가 골드 빛으로 각질층 → 표피 → 진피 세포를 파고들고 섬유 초매크로로 이어집니다. 이어서 로즈 스윕과 쿨블루 매크로, 네 빛(골드·로즈·쿨블루·화이트)을 나란히 놓은 4분할 비교, 바닥에 네 빛깔이 번지는 거치대 엔딩까지 — 17.5초로 “한 대로, 네 가지 빛”을 보여 주는 4모드 LED 뷰티 디바이스 광고입니다.',
       video: 'assets/video/pf36.mp4',
       poster: 'assets/img/pf36_cover.jpg',
@@ -78,7 +78,7 @@
       code: 'PF31',
       cat: '제품 히어로 · 시네마틱',
       title: '울림 ULLIM H1 — 무선 헤드폰 시네마틱 히어로',
-      product: 'ULLIM H1 (가상 브랜드) · WIRELESS HEADPHONE',
+      product: 'ULLIM H1 · WIRELESS HEADPHONE',
       desc: '빛줄기 실루엣으로 시작해 그릴 · 가죽 박음질 · 힌지 매크로 3컷, 소리 고리가 감기는 둘레 카메라, 로고 끝 카드까지 이어지는 12초 제품 광고입니다. 촬영과 모델 없이 제품 사진만으로 만들었습니다.',
       video: 'assets/video/pf31.mp4',
       poster: 'assets/img/work_pf31.jpg',
@@ -110,7 +110,7 @@
       code: 'PF33',
       cat: '뷰티 히어로 · 앰플',
       title: '소담빛 골든듀 — 앰플 뷰티 히어로',
-      product: 'SODAMBIT Golden Dew Ampoule (가상 브랜드)',
+      product: 'SODAMBIT Golden Dew Ampoule',
       desc: '스포이드 끝에서 맺힌 금빛 방울의 매크로에서 물 위 슬로 스플래시(물기둥 · 왕관 방울 · 물결)로 이어지고, 카메라가 빠지며 병 둘레를 돌고 띠 빛이 스칩니다. 복숭아빛 배경과 잎 그림자까지 빛 온도를 설계한 8초 뷰티 컷입니다.',
       video: 'assets/video/pf33.mp4',
       poster: 'assets/img/work_pf33.jpg',
@@ -142,7 +142,7 @@
       code: 'PF34',
       cat: '뷰티 세럼 광고',
       title: '라온결 하이드라 레이어 — 세럼 광고 컷',
-      product: 'RAONGYEOL Hydra Layer Serum (가상 브랜드)',
+      product: 'RAONGYEOL Hydra Layer Serum',
       desc: '어두운 무대에서 띠 빛에 드러나는 세럼 병 → 스포이드 끝 방울 매크로 → 투명한 물 층 3장을 지나 떨어지는 방울과 왕관 튐 → 카메라가 물러나며 입체 금속 글자 끝 화면. 3판으로 다듬은 최종 컷입니다.',
       video: 'assets/video/pf34.mp4',
       poster: 'assets/img/work_pf34.jpg',
@@ -174,7 +174,7 @@
       code: 'PF35',
       cat: '자연 무대 · 향수',
       title: '온숲 모스아일 — 자연 무대 향수 컷',
-      product: 'ONSOOP Moss Isle Eau de Parfum (가상 브랜드)',
+      product: 'ONSOOP Moss Isle Eau de Parfum',
       desc: '구름 바다 위 떠 있는 바위섬으로 다가가 풀숲 높이 매크로(앞 들꽃 → 병으로 초점 이동, 웅덩이에 떨어지는 물방울)로 이어지고, 천천히 병 둘레를 돕니다. 낮은 노을 역광과 바위·이끼·하늘로 꾸민 12초 향수 광고입니다.',
       video: 'assets/video/pf35.mp4',
       poster: 'assets/img/work_pf35.jpg',
@@ -206,7 +206,7 @@
       code: 'PF30',
       cat: '구조 분해 · 작동 원리',
       title: '말끔 C1 — 무선청소기 사이클론 흡입 구조 분해',
-      product: 'MALKEUM C1 Cordless Vacuum (가상 브랜드)',
+      product: 'MALKEUM C1 Cordless Vacuum',
       desc: '바닥 먼지 → 헤드 흡입 → 투명 몸통 회전 → 앞쪽 절반을 절개해 공기와 먼지의 길을 이름표로 설명 → 6개 부품 분해도 → 표준·강력 모드 → 히어로 컷. “먼지는 돌고, 공기는 빠지고”라는 작동 원리를 20초로 풀었습니다.',
       video: 'assets/video/pf30.mp4',
       poster: 'assets/img/work_pf30.jpg',
@@ -238,7 +238,7 @@
       code: 'PF29',
       cat: '상세페이지 GIF · 루프',
       title: '여울 UV 패치 — 3층 차단 구조 7초 루프',
-      product: 'YEOUL UV Defense Patch (가상 브랜드)',
+      product: 'YEOUL UV Defense Patch',
       desc: '피부 위로 3층(밀착 젤 · UV 차단 코어 · 에어메쉬) 패치가 내려앉고, 금빛 햇빛 리본은 위로 반사되며 보라 UV 입자는 코어에서 사라집니다. 메쉬 구멍으로 공기와 수분이 올라오는 7초 반복 루프 — 상세페이지용 GIF와 1:1 영상으로 제작했습니다. 효능·수치 문구는 넣지 않았습니다.',
       video: 'assets/video/pf29.mp4',
       poster: 'assets/img/work_pf29.jpg',
@@ -569,15 +569,6 @@
     });
   }
 
-  /* ---------- SNS 3채널 (계정 개설 전: #contact 안내 토스트) ---------- */
-  $$('.sns-link, .sns-ico-btn').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      if (a.getAttribute('data-status') === 'soon') {
-        e.preventDefault();
-        showToast('@chronov.studio ' + (a.getAttribute('data-sns') || 'SNS') + ' 채널 준비 중 · 이메일로 먼저 문의해 주세요');
-      }
-    });
-  });
 
   /* ---------- Work modal ---------- */
   var modal = $('#workModal');
