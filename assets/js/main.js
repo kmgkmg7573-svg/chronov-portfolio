@@ -318,19 +318,105 @@
     reveals.forEach(function (el) { el.classList.add('in'); });
   }
 
+  /* ---------- Count-up numbers + A/B bar charts (Why 3D) ---------- */
+  var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function fmtNum(v, dec) {
+    return Number(v).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function countText(el, v) {
+    var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    var pre = el.getAttribute('data-prefix') || '';
+    var suf = el.getAttribute('data-suffix') || '';
+    return pre + fmtNum(v, dec) + suf;
+  }
+  function runCount(el) {
+    var from = parseFloat(el.getAttribute('data-from') || '0');
+    var to = parseFloat(el.getAttribute('data-to'));
+    if (isNaN(to)) return;
+    var dur = parseInt(el.getAttribute('data-dur') || '1400', 10);
+    var t0 = null;
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = countText(el, from + (to - from) * e);
+      if (p < 1) requestAnimationFrame(step);
+      else el.textContent = countText(el, to);
+    }
+    requestAnimationFrame(step);
+  }
+  var abStats = $$('.ab-stat[data-ab]');
+  if (abStats.length) {
+    if (!reduceMotion) {
+      abStats.forEach(function (stat) {
+        stat.querySelectorAll('[data-count]').forEach(function (el) {
+          el.textContent = countText(el, parseFloat(el.getAttribute('data-from') || '0'));
+        });
+      });
+    }
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      var abObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          var stat = e.target;
+          stat.classList.add('in');
+          stat.querySelectorAll('[data-count]').forEach(function (el) {
+            if (el.getAttribute('data-counted') === '1') return;
+            el.setAttribute('data-counted', '1');
+            runCount(el);
+          });
+          abObs.unobserve(stat);
+        });
+      }, { threshold: 0.4 });
+      abStats.forEach(function (stat) { abObs.observe(stat); });
+    } else {
+      abStats.forEach(function (stat) {
+        stat.classList.add('in');
+        stat.querySelectorAll('[data-count]').forEach(function (el) {
+          el.textContent = countText(el, parseFloat(el.getAttribute('data-to')));
+        });
+      });
+    }
+  }
+
+  /* ---------- Versus rows: sequential focus highlight on scroll ---------- */
+  var vsRows = $$('.v6-row');
+  if (vsRows.length && 'IntersectionObserver' in window) {
+    var vsObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        e.target.classList.toggle('is-focus', e.isIntersecting);
+      });
+    }, { rootMargin: '-42% 0px -42% 0px', threshold: 0 });
+    vsRows.forEach(function (row) { vsObs.observe(row); });
+  }
+
   /* ---------- Active nav ---------- */
   var navLinks = $$('[data-nav]');
-  var sections = ['portfolio', 'services', 'process', 'contact'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  var sections = ['portfolio', 'why3d', 'services', 'process', 'contact'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
   function setActive(id) {
     navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-nav') === id); });
   }
-  if ('IntersectionObserver' in window && sections.length) {
-    var navObs = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) setActive(e.target.id);
+  if (sections.length) {
+    var updateActive = function () {
+      var mid = window.innerHeight * 0.5;
+      var active = '';
+      sections.forEach(function (s) {
+        var r = s.getBoundingClientRect();
+        if (r.top <= mid && r.bottom > mid) active = s.id;
       });
-    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-    sections.forEach(function (s) { navObs.observe(s); });
+      if (!active) {
+        var bestD = Infinity;
+        sections.forEach(function (s) {
+          var r = s.getBoundingClientRect();
+          var d = r.top > mid ? r.top - mid : (r.bottom < mid ? mid - r.bottom : 0);
+          if (d < bestD) { bestD = d; active = s.id; }
+        });
+      }
+      if (active) setActive(active);
+    };
+    window.addEventListener('scroll', updateActive, { passive: true });
+    window.addEventListener('resize', updateActive);
+    updateActive();
   }
 
   /* ---------- Toast ---------- */
